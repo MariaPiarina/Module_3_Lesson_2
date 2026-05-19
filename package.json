@@ -1,0 +1,17 @@
+{
+  "name": "note-project",
+  "version": "1.0.0",
+  "description": "add notes to list",
+  "license": "ISC",
+  "author": "Maria",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/yargs": "^17.0.35",
+    "chalk": "^4.1.2",
+    "yargs": "^18.0.0"
+  }
+}
